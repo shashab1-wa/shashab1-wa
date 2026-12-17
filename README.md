@@ -2,6 +2,12 @@
 
 **Robotics · Natural Language Processing · Data**
 
+Master's in Data Science at UMBC · Expected graduation: May 2027
+
+Undergraduate background in Mechanical Engineering (2021)
+
+Previously a backend developer and programmer analyst at Cognizant.
+
 ---
 
 ## Featured work
