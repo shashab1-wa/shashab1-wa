@@ -1,16 +1,27 @@
-## Hi there 👋
+# Shashankdev Berailly
 
-<!--
-**shashab1-wa/shashab1-wa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Robotics · Natural Language Processing · Data**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+### Robo Project
+Exploring how robots with different bodies can share a learned world model for grasping in simulation. *Repository private.*
+
+### Aviation Maintenance NLP
+A DATA 622 project with Abby Kuhn using NLP on FAA Service Difficulty Reports, with a 737NG explorer. [Explore the website](https://sdr-explorer-737ng.onrender.com).
+
+### [ISS Real-Time Orbital Tracker](https://github.com/shashab1-wa/ISS-Real-Time-Orbital-Tracker)
+Live ISS position tracking and visualization with REST, Kafka and PySpark streaming.
+
+### [Student Data Report](https://github.com/shashab1-wa/Student_Data_Report)
+Analysis of student academic performance and engagement.
+
+## More work
+
+[DATA 603 MapReduce assignment](https://github.com/shashab1-wa/data603-mapreduce-assignment)
+
+[US Cities Transportation Analysis](https://github.com/shashab1-wa/US-Cities-Transportation-analysis) — a fork exploring emissions and walkability in Montana.
+
+[DPTiny](https://github.com/shashab1-wa/DPTiny) — a fork from 3dimaging.
